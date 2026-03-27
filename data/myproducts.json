@@ -1,0 +1,199 @@
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":10,
+             "product_name":"Espresso mechine",
+             "imgSrc":"images/appliance1.png",
+             "price":15000
+             },
+             {
+             "product_id":11,
+             "product_name":"Fan",
+             "imgSrc":"images/appliance2.png",
+             "price":3500
+             },
+             {
+             "product_id":13,
+             "product_name":"bread toaster",
+             "imgSrc":"images/appliance3.png",
+             "price":7000
+             },
+             {
+             "product_id":14,
+             "product_name":"washing machine",
+             "imgSrc":"images/appliance4.png",
+             "price":13000
+             },
+             {
+             "product_id":15,
+             "product_name":"tv",
+             "imgSrc":"images/appliance5.png",
+             "price":25000
+             },
+             {
+             "product_id":16,
+             "product_name":"AC",
+             "imgSrc":"images/appliance6.png",
+             "price":26000
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+            "product_id":17,
+            "product_name":" men walnet",
+            "imgSrc":"images/men1.png",
+            "price":1000
+            },
+            {
+            "product_id":18,
+            "product_name":"men jean",
+            "imgSrc":"images/men2.png",
+            "price":1999
+            },
+            {
+            "product_id":19,
+            "product_name":"men sun glass",
+            "imgSrc":"images/men5.png",
+            "price":600
+            },
+            {
+            "product_id":20,
+            "product_name":"men watch",
+            "imgSrc":"images/men3.png",
+            "price":2000
+            },
+            {
+            "product_id":21,
+            "product_name":"men coat suit",
+            "imgSrc":"images/men6.png",
+            "price":10000
+            },
+            {
+            "product_id":22,
+            "product_name":"shirt",
+            "imgSrc":"images/men4.png",
+            "price":3000
+            }]
+            
+ },
+ {
+ "filter_id":5,
+ "products":[{
+             "product_id":23,
+             "product_name":"women palazzo",
+             "imgSrc":"images/women1.png",
+             "price":600
+             },
+             {
+             "product_id":24,
+             "product_name":"Women croptop",
+             "imgSrc":"images/women6.png",
+             "price":500
+             },
+             {
+             "product_id":25,
+             "product_name":"Women bag",
+             "imgSrc":"images/women3.png",
+             "price":1000
+             },
+             {
+             "product_id":26,
+             "product_name":"Women Watch",
+             "imgSrc":"images/women2.png",
+             "price":3000
+             },
+             {
+             "product_id":27,
+             "product_name":"shoes",
+             "imgSrc":"images/women5.png",
+             "price":1500
+             },
+             {
+             "product_id":28,
+             "product_name":"Women necklace ",
+             "imgSrc":"images/women4.png",
+             "price":600
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+              "product_id":29,
+              "product_name":" Biryani",
+              "imgSrc":"images/food1.png",
+              "price":399
+              },
+              {
+              "product_id":30,
+              "product_name":"pizza",
+              "imgSrc":"images/food2.png",
+              "price":250
+              },
+              {
+              "product_id":31,
+              "product_name":"pani puri",
+              "imgSrc":"images/food3.png",
+              "price":100
+              },
+              {
+              "product_id":32,
+              "product_name":"mixed salad",
+              "imgSrc":"images/food5.png",
+              "price":399
+              },
+              {
+              "product_id":33,
+              "product_name":"fruit cake",
+              "imgSrc":"images/food6.png",
+              "price":399
+              },
+              {
+              "product_id":34,
+              "product_name":"banana sandwich",
+              "imgSrc":"images/food4.png",
+              "price":150
+              }]
+ },
+ {
+ "filter_id":3,
+ "products":[{
+              "product_id":35,
+              "product_name":"Harry Potter",
+              "imgSrc":"images/book5.png",
+              "price":200
+              },
+              {
+              "product_id":36,
+              "product_name":"secret",
+              "imgSrc":"images/book3.png",
+              "price":200
+              },
+              {
+              "product_id":37,
+              "product_name":"dracula",
+              "imgSrc":"images/book4.png",
+              "price":150
+              },
+              {
+              "product_id":38,
+              "product_name":"frozen",
+              "imgSrc":"images/book1.png",
+              "price":300
+              },
+              {
+              "product_id":39,
+              "product_name":"botany",
+              "imgSrc":"images/book2.png",
+              "price":250
+              },
+              {
+              "product_id":40,
+              "product_name":"Ruskin bond",
+              "imgSrc":"images/book6.webp",
+              "price":150
+              }]
+ 
+}
+]

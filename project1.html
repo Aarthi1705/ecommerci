@@ -1,0 +1,156 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- jQuery -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<link rel="stylesheet" href="css/index.css">
+<script src="javascript/app.js"></script>
+    </style>
+</head>
+
+<body>
+    
+
+<header>Online Shopping</header>
+
+<nav class="navbar navbar-expand-md navbar-dark bg-dark"style="background-color:#2c3e50 ;color :black ;">
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#sample">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="sample">
+        <ul class="navbar-nav mx-auto">
+           
+            <li class="nav-item"><a  class="nav-link" href="#"role="button"onclick="displayitems(1)">HomeAppliances</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"role="button"onclick="displayitems(2)">Food</a></li>
+            <li class="nav-item"><a class="nav-link" href="#"role="button"onclick="displayitems(3)">Books</a></li>
+            <li class="nav-item dropdown">
+  <a class="nav-link btn btn-primary dropdown-toggle" role="button" data-toggle="dropdown">CLOTHING</a>
+  <div class="dropdown-menu">
+  <a class="dropdown-item"role="button"onclick="displayitems(4)">MEN'S WEAR</a>
+  <a class="dropdown-item"role="button"onclick="displayitems(5)">WOMEN'S WEAR</a>
+  <div id="4" style="display:none;"> 
+    <h3>mens wear</h3>
+    <img src="images/men1.png"width="150">
+    <img src="images/men2.png"width="150">
+    <img src="images/men3.png"width="150">
+    <img src="images/men4.png"width="150">
+    <img src="images/men5.png"width="150">
+     <img src="images/men6.png"width="150">
+     </div>
+     <div id="5" style="display:none;">
+    <h3>women's wear</h3>
+    <img src="images/women1.png"width="150">
+    <img src="images/women2.png"width="150">
+    <img src="images/women3.png"width="150">
+    <img src="images/women4.png"width="150">
+    <img src="images/women5.png"width="150">
+     <img src="images/women6.png"width="150">
+     </div>
+    
+  </div>
+  </div>
+</li>
+
+            
+                    
+        </ul>
+    </div>
+</nav>
+<div class="myRow">
+
+<!-- Carousel inside container -->
+<div class="carousel-wrapper">
+    <div id="demo" class="carousel slide" data-ride="carousel">
+
+        <ul class="carousel-indicators">
+            <li data-target="#demo" data-slide-to="0" class="active"></li>
+            <li data-target="#demo" data-slide-to="1"></li>
+            <li data-target="#demo" data-slide-to="2"></li>
+            <li data-target="#demo" data-slide-to="3"></li>
+            <li data-target="#demo" data-slide-to="4"></li>
+        </ul>
+
+        <div class="carousel-inner">
+            
+
+
+            <div class="carousel-item active">
+                <div class="carousel-multi">
+                    <img src="images/appliance1.png">
+                    <img src="images/appliance2.png">
+                    <img src="images/appliance3.png">
+                    <img src="images/appliance4.png">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="carousel-multi">
+                    <img src="images/food1.png">
+                    <img src="images/food2.png">
+                    <img src="images/food3.png">
+                    <img src="images/food4.png">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="carousel-multi">
+                    <img src="images/book5.png">
+                    <img src="images/book1.png">
+                    <img src="images/book2.png">
+                    <img src="images/book3.png">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="carousel-multi">
+                    <img src="images/men2.png">
+                    <img src="images/men3.png">
+                    <img src="images/men4.png">
+                    <img src="images/men5.png">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="carousel-multi">
+                    <img src="images/women2.png">
+                    <img src="images/women3.png">
+                    <img src="images/women5.png">
+                    <img src="images/women6.png">
+                </div>
+            </div>
+
+        </div>
+
+        <a class="carousel-control-prev" href="#demo" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+
+    </div>
+    </div>
+</div>
+
+
+<div id="flexOutput"></div>
+<div id="finalBill"></div>
+<footer>
+    &copy; 2026 Online Shopping. All Rights Reserved.
+</footer>
+
+</body>
+</html>
